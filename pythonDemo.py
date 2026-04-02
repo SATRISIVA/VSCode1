@@ -8,3 +8,5 @@ elif x==b:
     print(x)
 else:    print("x is not equal to k and b")     
 
+print("hello world")
+print("welcome to python programming")
